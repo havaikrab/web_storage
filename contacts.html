@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты</title>
+    <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .nav-link {
+            color: white}
+        .nav-link:hover {
+            color: white;
+            background-color: rgb(130, 130, 130);
+            border-radius: 5px}
+        .nav-link.active {
+            background-color: blue;
+            color: white;
+            border-radius: 5px}
+        .dropdown-item {
+            color: white;
+            }
+        .dropdown-item:hover {
+            color: white;
+            background-color: blue;
+            border-radius: 5px}
+        .btn-primary {
+            color: blue;
+            width: 200px;
+            --bs-btn-bg: transparent;
+            --bs-btn-border-color: blue}
+    </style>
+</head>
+<body>
+    <div class="col-2 bg-dark p-5 text-white nav-link" style="position: fixed; height: 100vh">
+        <div class="row">
+            <h4 class="d-flex align-items-center">
+                <img src="icons/logo_b.svg" alt="Логотип" class="img-fluid me-2" style="width: 40px;">Меню
+            </h4>
+        </div>
+        <ul class="nav flex-column">
+            <li class="nav-item">
+                <a class="nav-link" href="main_page.html">Главная</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="catalog.html">Каталог</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="category.html">Категории</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">Заказы</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="contacts.html" style="nav-link-hover-color: black">Контакты</a>
+            </li>
+        </ul>
+        <footer style="position: fixed; bottom: 0; left: 0; width: 100hv; background-color: dark; color: white; text-align: center; padding: 10px;">
+            <div class="btn-group dropup">
+                <button type="button" class="btn btn-secondary dropdown-toggle d-flex align-items-center" data-bs-toggle="dropdown" aria-expanded="false" style="background-color: transparent">
+                    <img src="icons/smile.svg" alt="Ваше фото" class="img-fluid me-2" style="width: 40px;">Пользователь
+                </button>
+                <ul class="dropdown-menu" style="background-color: rgb(110, 110, 110)">
+                    <li><button class="dropdown-item" type="button">Профиль</button></li>
+                    <li><button class="dropdown-item" type="button">Выход</button></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+    <div class="col-10" style="margin-left: 16.7%">
+        <div class="mx-auto p-2" style="width: 200px;">
+            <h1>Контакты</h1>
+        </div>
+        <div class="row">
+            <div class="col-6">
+                <div class="container" style="padding: 50px">
+                    <div class="card">
+                        <div class="card-body">
+                            <form>
+                                <div class="mb-3">
+                                    <p>Имя</p>
+                                    <input type="text" class="form-control">
+                                </div>
+                                <div class="mb-3">
+                                    <p>Почта</p>
+                                    <div class="input-group mb-3">
+                                        <span class="input-group-text">@</span>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <p>Сообщение</p>
+                                    <textarea class="form-control" rows="3"></textarea>
+                                </div>
+                                <button class="btn btn-primary" style="color: white; --bs-btn-bg: blue">Отправить</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-5" style="padding: 50px">
+                <h3>Наши контакты</h3>
+                <p>Когда-нибудь здесь будет размещена информация о компании, продающей летающие тарелки в розницу,
+                    а также топливо и запчасти для них.</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
